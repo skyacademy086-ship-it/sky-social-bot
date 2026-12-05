@@ -2,27 +2,17 @@ name: Post new YouTube videos to Telegram
 on:
   schedule: [{cron: '4,14,24,34,44,54 * * * *'}]
   workflow_dispatch:
-  repository_dispatch:
-    types: [poll]
 concurrency: {group: poster, cancel-in-progress: false}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - run: python3 post_new_videos.py
-        env: {TELEGRAM_BOT_TOKEN: '${{ secrets.TELEGRAM_BOT_TOKEN }}'}
-      - name: Save state
-        run: |
-          git config user.name sky-bot; git config user.email bot@users.noreply.github.com
-          git add state && (git diff --cached --quiet || (git commit -m "state" && git push))
-      - name: Heartbeat ping (dead-man switch)
-        if: always()
+      - name: Poll loop (re-dispatches itself at the end)
         env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           HB: ${{ secrets.HEARTBEAT_URL || 'https://hc-ping.com/9231495c-e5bb-447e-aadb-9101f1c5b9e1' }}
-          ST: ${{ job.status }}
-        run: |
-          [ -z "$HB" ] && exit 0
-          if [ "$ST" = "success" ]; then curl -fsS -m 10 --retry 3 "$HB" >/dev/null; else curl -fsS -m 10 --retry 3 "$HB/fail" >/dev/null; fi
+        run: ./poll_loop.sh
