@@ -20,7 +20,9 @@ jobs:
           git add state && (git diff --cached --quiet || (git commit -m "state" && git push))
       - name: Heartbeat ping (dead-man switch)
         if: always()
-        env: {HB: '${{ secrets.HEARTBEAT_URL }}', ST: '${{ job.status }}'}
+        env:
+          HB: ${{ secrets.HEARTBEAT_URL || 'https://hc-ping.com/9231495c-e5bb-447e-aadb-9101f1c5b9e1' }}
+          ST: ${{ job.status }}
         run: |
           [ -z "$HB" ] && exit 0
           if [ "$ST" = "success" ]; then curl -fsS -m 10 --retry 3 "$HB" >/dev/null; else curl -fsS -m 10 --retry 3 "$HB/fail" >/dev/null; fi
