@@ -46,4 +46,19 @@ for v,t in reversed(new):  # oldest first
     res=send_photo(b,cap,url) if b else tg('sendMessage',chat_id=CHAT,text=cap,reply_markup=json.dumps({'inline_keyboard':[[{'text':'▶ Watch now','url':url}]]}))
     if not res.get('ok'): print('send failed',res); sys.exit(1)
     posted.append(v); json.dump(posted,open(STATE,'w'))  # save after each so we never double post
+# --- attachments: PDFs/docs mapped to a video id in attachments.json, sent after that video was posted, once each
+ATT='attachments.json'; SENT='state/sent_docs.json'
+if os.path.exists(ATT):
+    att=json.load(open(ATT)); sent=json.load(open(SENT)) if os.path.exists(SENT) else []
+    for v,docs in att.items():
+        if v not in posted: continue
+        for d in docs:
+            url,cap=(d['url'],d.get('caption','')) if isinstance(d,dict) else (d,'')
+            key=v+'|'+url
+            if key in sent: continue
+            print('doc:',url)
+            if os.environ.get('DRY_RUN'): continue
+            res=tg('sendDocument',chat_id=CHAT,document=url,caption=cap[:1024])
+            if not res.get('ok'): print('doc failed',res); continue
+            sent.append(key); json.dump(sent,open(SENT,'w'))
 print('done',len(new))
