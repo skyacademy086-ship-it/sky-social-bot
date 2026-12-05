@@ -2,6 +2,8 @@ name: Post new YouTube videos to Telegram
 on:
   schedule: [{cron: '4,14,24,34,44,54 * * * *'}]
   workflow_dispatch:
+  repository_dispatch:
+    types: [poll]
 concurrency: {group: poster, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -16,3 +18,9 @@ jobs:
         run: |
           git config user.name sky-bot; git config user.email bot@users.noreply.github.com
           git add state && (git diff --cached --quiet || (git commit -m "state" && git push))
+      - name: Heartbeat ping (dead-man switch)
+        if: always()
+        env: {HB: '${{ secrets.HEARTBEAT_URL }}', ST: '${{ job.status }}'}
+        run: |
+          [ -z "$HB" ] && exit 0
+          if [ "$ST" = "success" ]; then curl -fsS -m 10 --retry 3 "$HB" >/dev/null; else curl -fsS -m 10 --retry 3 "$HB/fail" >/dev/null; fi
