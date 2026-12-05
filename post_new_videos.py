@@ -31,6 +31,7 @@ def send_photo(b,caption,url):
     return json.load(urllib.request.urlopen(r,timeout=60))
 feed=ET.fromstring(get(f'https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}'))
 items=[(e.find('y:videoId',NS).text,e.find('a:title',NS).text) for e in feed.findall('a:entry',NS)]
+os.makedirs('state',exist_ok=True)
 first=not os.path.exists(STATE)
 posted=json.load(open(STATE)) if not first else []
 new=[(v,t) for v,t in items if v not in posted]
