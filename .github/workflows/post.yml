@@ -2,6 +2,9 @@ name: Post new YouTube videos to Telegram
 on:
   schedule: [{cron: '4,14,24,34,44,54 * * * *'}]
   workflow_dispatch:
+    inputs:
+      loops: {default: '32'}
+      sleep: {default: '600'}
 concurrency: {group: poster, cancel-in-progress: false}
 permissions: {contents: write, actions: write}
 jobs:
@@ -14,5 +17,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GH_TOKEN: ${{ github.token }}
+          LOOPS: ${{ inputs.loops || '32' }}
+          SLEEP: ${{ inputs.sleep || '600' }}
           HB: ${{ secrets.HEARTBEAT_URL || 'https://hc-ping.com/9231495c-e5bb-447e-aadb-9101f1c5b9e1' }}
         run: ./poll_loop.sh
