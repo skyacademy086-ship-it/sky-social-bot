@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
 """Post Instagram Reels for YouTube Shorts after the Short is public (i.e. its id is in state/posted.json).
-reels.json maps YouTube id -> {video_url, caption}. Env: IG_PAGE_TOKEN, IG_USER_ID. DRY_RUN=1 to skip."""
+reels.json maps YouTube id -> {video_url, caption}. Env: IG_PAGE_TOKEN or IG_USER_TOKEN (long-lived, expires ~4 Feb 2027), IG_USER_ID. DRY_RUN=1 to skip."""
 import os,json,time,urllib.request,urllib.parse
 G='https://graph.facebook.com/v21.0/'
-TOK=os.environ.get('IG_PAGE_TOKEN',''); IG=os.environ.get('IG_USER_ID','17841417370771359')
+TOK=os.environ.get('IG_PAGE_TOKEN',''); IG=os.environ.get('IG_USER_ID') or '17841417370771359'
+PAGE=os.environ.get('FB_PAGE_ID') or '1350464301490897'
+if not TOK and os.environ.get('IG_USER_TOKEN'):  # derive the (non-expiring) page token from the long-lived user token
+    try:
+        acc=json.load(urllib.request.urlopen(G+'me/accounts?fields=access_token&access_token='+os.environ['IG_USER_TOKEN'],timeout=60))
+        TOK=next((p['access_token'] for p in acc.get('data',[]) if p['id']==PAGE),'')
+    except Exception as e: print('reels: token error',e)
 DONE='state/reels_posted.json'
 def call(path,method='GET',**kw):
     kw['access_token']=TOK; q=urllib.parse.urlencode(kw)
