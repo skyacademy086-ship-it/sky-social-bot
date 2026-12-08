@@ -3,3 +3,4 @@ ca/out/*/*.html
 ca/out/*/*.js
 ca/out/*/short.mp4
 __pycache__/
+carousel/out/

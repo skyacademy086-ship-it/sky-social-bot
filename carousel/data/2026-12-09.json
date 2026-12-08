@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-09", "subject": "POLITY", "topic": "Fundamental Rights vs DPSP",
+ "slides": [
+  {"type":"cover","title":"FUNDAMENTAL RIGHTS<br>vs DPSP","sub":"Part III vs Part IV – exam లో ప్రతిసారి వచ్చే comparison","chips":["APPSC","TGPSC","SSC","RRB","Groups"]},
+  {"type":"table","title":"BASICS","tag":"ఒక్క చూపులో","cols":["FUNDAMENTAL RIGHTS","DPSP"],
+   "rows":[["Part","<b>Part III</b>","<b>Part IV</b>"],["Articles","<b>Art 12 – 35</b>","<b>Art 36 – 51</b>"],["Borrowed from","<b>USA</b> (Bill of Rights)","<b>Ireland</b>"],["Nature","<b>Negative</b> – State ను ఆపుతాయి","<b>Positive</b> – State కు దిశ చూపుతాయి"],["Aim","<b>Political</b> democracy","<b>Social & economic</b> democracy"]],
+   "memory":"Rights → USA &nbsp;|&nbsp; Directives → Ireland"},
+  {"type":"table","title":"COURT లో అమలు అవుతాయా?","tag":"Enforceability","cols":["FUNDAMENTAL RIGHTS","DPSP"],
+   "rows":[["Justiciable?","<b>YES</b> – court లో enforce చేయవచ్చు","<b>NO</b> – <b>Art 37</b> (non-justiciable)"],["Remedy","<b>Art 32</b> (Supreme Court)<br><b>Art 226</b> (High Courts)","Court కి వెళ్ళలేం"],["But…","Reasonable restrictions ఉంటాయి","Governance లో <b>fundamental</b> – laws చేసేటప్పుడు State apply చేయాలి (Art 37)"]],
+   "memory":"Ambedkar: <b>Art 32 = heart and soul</b> of the Constitution"},
+  {"type":"list","title":"6 FUNDAMENTAL RIGHTS","tag":"Part III",
+   "items":[["Right to Equality","Art 14 – 18"],["Right to Freedom","Art 19 – 22"],["Right against Exploitation","Art 23 – 24"],["Freedom of Religion","Art 25 – 28"],["Cultural & Educational Rights","Art 29 – 30"],["Right to Constitutional Remedies","Art 32"]],
+   "note":"Right to Property ని <b>44th Amendment (1978)</b> FR నుండి తీసేశారు → ఇప్పుడు <b>Art 300A</b> (legal right)."},
+  {"type":"list","title":"DPSP – 3 GROUPS","tag":"Part IV (Constitution లో ఈ పేర్లు లేవు)",
+   "items":[["Socialistic","Art 38, 39, 39A, 41, 42, 43, 43A, 47"],["Gandhian","Art 40 (Panchayats), 43 (cottage industries), 46, 47, 48"],["Liberal-Intellectual","Art 44 (UCC), 45, 48, 48A, 49, 50, 51"]],
+   "note":"Art 40 → Village Panchayats &nbsp;|&nbsp; Art 44 → Uniform Civil Code &nbsp;|&nbsp; Art 50 → Judiciary ను Executive నుండి వేరు చేయడం &nbsp;|&nbsp; Art 51 → International peace"},
+  {"type":"table","title":"AMENDMENTS తో వచ్చిన DPSP","tag":"PYQ favourite","cols":["AMENDMENT","ADDED"],
+   "rows":[["<b>42nd (1976)</b>","<b>39A</b> free legal aid, <b>43A</b> workers in management, <b>48A</b> environment & forests"],["<b>44th (1978)</b>","<b>38(2)</b> – income inequalities తగ్గించడం"],["<b>86th (2002)</b>","<b>Art 45</b> మార్చారు – 6 ఏళ్ల లోపు పిల్లల care & education (<b>21A</b> FR గా వచ్చింది)"],["<b>97th (2011)</b>","<b>43B</b> – co-operative societies ప్రోత్సాహం"]],
+   "memory":"42nd = <b>Mini Constitution</b> – 3 కొత్త DPSPs"},
+  {"type":"list","title":"FR vs DPSP – KEY CASES","tag":"Supreme Court",
+   "items":[["Champakam Dorairajan (1951)","Conflict వస్తే <b>FR ఎక్కువ</b> – DPSP subordinate"],["Golaknath (1967)","Parliament FR ను amend చేయలేదు అని చెప్పింది"],["Kesavananda Bharati (1973)","FR amend చేయవచ్చు, కానీ <b>Basic Structure</b> ను మార్చలేరు"],["Minerva Mills (1980)","FR – DPSP మధ్య <b>harmony & balance</b> = Basic Structure"]],
+   "note":"Exam tip: <b>'balance'</b> అనే పదం కనిపిస్తే → <b>Minerva Mills</b>"},
+  {"type":"memory","title":"MEMORY TRICKS","tag":"గుర్తుపెట్టుకోండి",
+   "items":["FR = <b>F</b>ight in court (justiciable) &nbsp;•&nbsp; DPSP = <b>D</b>irection to State","Part <b>3</b> → <b>Rights</b> &nbsp;|&nbsp; Part <b>4</b> → <b>Directives</b> (3 కంటే 4 పెద్ద బాధ్యత!)","FR: <b>12 to 35</b> &nbsp;•&nbsp; DPSP: <b>36 to 51</b> &nbsp;•&nbsp; Fundamental Duties: <b>51A</b> (Part IVA)","Ambedkar: DPSP = <b>'novel features'</b> of the Constitution"]},
+  {"type":"quiz","title":"QUICK QUIZ","tag":"Comments లో answers రాయండి",
+   "qs":[["Which Article says DPSPs are not enforceable by courts?","(a) Art 32 &nbsp; (b) Art 37 &nbsp; (c) Art 39 &nbsp; (d) Art 51"],["Uniform Civil Code is mentioned in?","(a) Art 40 &nbsp; (b) Art 44 &nbsp; (c) Art 45 &nbsp; (d) Art 48A"],["Which case said FR–DPSP balance is part of Basic Structure?","(a) Golaknath &nbsp; (b) Kesavananda &nbsp; (c) Minerva Mills &nbsp; (d) Champakam"]],
+   "ans":"Answers: 1-b, 2-b, 3-c"},
+  {"type":"cta","title":"ఇలాంటి daily notes కోసం<br>SKY Academy ని follow అవ్వండి","sub":"Full Polity classes – మన YouTube channel & App లో"}
+ ]
+}
