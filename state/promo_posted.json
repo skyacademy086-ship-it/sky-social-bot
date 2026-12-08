@@ -1,10 +1,12 @@
 {
  "UTLamT9dxTA": {
   "ig": "18147467458612949",
-  "ig_link": "https://www.instagram.com/p/Dgrm_WUD6Ou/"
+  "ig_link": "https://www.instagram.com/p/Dgrm_WUD6Ou/",
+  "cap_fixed": "fail:{\"error\": {\"message\": \"(#3) Unknown method\", \"code\": 3, \"type\": \"OAuthException\", \"fbtrace_id\": \"AoaX9kv9hlOPvoD5nLx4lZ-\"}}"
  },
  "wmkKcSQelo8": {
   "ig": "18090125588709359",
-  "ig_link": "https://www.instagram.com/p/DgsL5y9Gmre/"
+  "ig_link": "https://www.instagram.com/p/DgsL5y9Gmre/",
+  "cap_fixed": "fail:{\"error\": {\"message\": \"(#3) Unknown method\", \"code\": 3, \"type\": \"OAuthException\", \"fbtrace_id\": \"AWie5o5RPgrLzV7RDNxBKtW\"}}"
  }
 }
