@@ -7,7 +7,6 @@ for i in $(seq 1 "$LOOPS"); do
   if python3 post_new_videos.py; then ok=1; else ok=0; fi
   python3 post_reels.py || true
   python3 post_ca.py || true
-  python3 post_promo.py || true
   git config user.name sky-bot; git config user.email bot@users.noreply.github.com
   git add state
   if ! git diff --cached --quiet; then

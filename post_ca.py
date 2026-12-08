@@ -46,3 +46,5 @@ for mf in sorted(glob.glob('ca/out/*/manifest.json')):
                     st['ig']=p['id']; pl=req(G+p['id']+'?'+urllib.parse.urlencode({'fields':'permalink','access_token':tok})).get('permalink'); st['ig_link']=pl
             else: print('ca ig children failed',kids)
     json.dump(done,open(DONE,'w'),indent=1)
+# also run Instagram promo posts (picked up by an already-running loop)
+import subprocess; subprocess.run(['python3','post_promo.py'])
