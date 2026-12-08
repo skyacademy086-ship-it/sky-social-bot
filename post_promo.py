@@ -14,6 +14,14 @@ def ig_token():
     acc=req(G+'me/accounts?fields=access_token&access_token='+os.environ['IG_USER_TOKEN'])
     return next((p['access_token'] for p in acc.get('data',[]) if p['id']==PAGE),'')
 tok=None
+# one-time caption fix for already-posted promos (no 'link in bio')
+for p in json.load(open('promo/promos.json')):
+    st=done.get(p['id'],{})
+    if st.get('ig') and not st.get('cap_fixed'):
+        tok=tok or ig_token()
+        if not tok: break
+        r=req(G+st['ig'],{'caption':p['caption'],'access_token':tok}); print('promo caption fix',p['id'],r)
+        st['cap_fixed']=r.get('success') and 1 or ('fail:'+json.dumps(r)[:200]); json.dump(done,open(DONE,'w'),indent=1)
 for p in json.load(open('promo/promos.json')):
     if done.get(p['id'],{}).get('ig'): continue
     tok=tok or ig_token()

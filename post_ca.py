@@ -31,7 +31,7 @@ for mf in sorted(glob.glob('ca/out/*/manifest.json')):
     if not st.get('ig'):
         tok=ig_token()
         if tok:
-            cap=f"📰 Daily Current Affairs | {dl}\nIndia • Andhra Pradesh • Telangana – Telugu + English (Tinglish) with Static GK & Exam Angle. Swipe ➡️"+FOOT+"\n🔗 Link in bio\n\n#currentaffairs #dailycurrentaffairs #telugucurrentaffairs #APPSC #TGPSC #SSC #RRB #SKYAcademyTelugu"
+            cap=f"📰 Daily Current Affairs | {dl}\nIndia • Andhra Pradesh • Telangana – Telugu + English (Tinglish) with Static GK & Exam Angle. Swipe ➡️"+FOOT+(f"\n▶️ Watch on our YouTube channel now: youtube.com/shorts/{m['youtube']}" if m.get('youtube') else "\n▶️ Watch on our YouTube channel now: youtube.com/@skyacademytelugu")+"\n\n#currentaffairs #dailycurrentaffairs #telugucurrentaffairs #APPSC #TGPSC #SSC #RRB #SKYAcademyTelugu"
             kids=[req(G+f'{IG}/media',{'image_url':u,'is_carousel_item':'true','access_token':tok}).get('id') for u in urls]
             if all(kids):
                 c=req(G+f'{IG}/media',{'media_type':'CAROUSEL','children':','.join(kids),'caption':cap,'access_token':tok})
