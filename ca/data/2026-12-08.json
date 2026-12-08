@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-08",
+ "india": [
+  {
+   "tag": "Aviation",
+   "h": "India to build own civilian aircraft by 2029: Ram Mohan Naidu",
+   "pts": [
+    "Union Civil Aviation Minister <b>K. Ram Mohan Naidu</b> – Invest Telangana Global Summit (Hyderabad, <b>8 Dec</b>) లో ప్రకటన.",
+    "<b>2029</b> నాటికి India సొంతంగా <b>civilian aircraft</b> తయారు చేస్తుంది.",
+    "ప్రస్తుత commercial fleet ~<b>860 aircraft</b>; మరో <b>1,600</b> orders లో ఉన్నాయి.",
+    "Hyderabad లో <b>C-130J, Apache, Rafale</b> parts + <b>Safran LEAP</b> engine MRO."
+   ],
+   "gk": "Regional connectivity scheme <b>UDAN</b> (Ude Desh ka Aam Nagrik) ప్రారంభం: <b>2016</b>.",
+   "ex": "Aviation regulator = <b>DGCA</b>; airports నిర్వహణ = <b>AAI</b> (Ministry of Civil Aviation)."
+  },
+  {
+   "tag": "Economy",
+   "h": "Oil PSUs allowed to hire Chinese-linked ships amid West Asia crisis",
+   "pts": [
+    "Finance Ministry <b>Department of Expenditure</b> OM (<b>7 Dec</b>): <b>GFR Rule 144(xi)</b> నుంచి exemption.",
+    "<b>IOCL, BPCL, HPCL</b> – China/Hong Kong vessels తో crude, LPG, LNG తెప్పించుకోవచ్చు.",
+    "Validity: <b>6 months</b> లేదా West Asia crisis ముగిసే వరకు (ఏది ముందైతే అది).",
+    "Strait of Hormuz దాదాపు మూతపడటంతో freight ~<b>$2.6 → $6-7</b> per barrel."
+   ],
+   "gk": "<b>Strait of Hormuz</b> = Persian Gulf ని <b>Gulf of Oman</b> తో కలుపుతుంది.",
+   "ex": "Land-border దేశాల bidders పై curbs: <b>2020</b> నుంచి (<b>GFR 2017</b> కింద)."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Science & Tech",
+   "h": "Amaravati Quantum Valley: 120-qubit IBM computer by Jan 15",
+   "pts": [
+    "<b>IBM</b> + <b>TCS</b> తో <b>120-qubit</b> quantum computer; parts Amaravati చేరాయి.",
+    "Installation <b>15 Jan</b> నాటికి; building works <b>L&T</b>. PM చేతుల మీదుగా ప్రారంభం <b>3 Feb 2027</b> (plan).",
+    "Target: <b>2030</b> నాటికి world <b>top-5</b> quantum hubs లో ఒకటి; <b>25,000</b> direct jobs.",
+    "<b>21 Dec</b> న Vijayawada లో <b>Quantum Leap Day</b>."
+   ],
+   "gk": "<b>National Quantum Mission</b>: Cabinet ఆమోదం <b>April 2023</b>, outlay <b>₹6,003.65 cr</b> (2023-24 to 2030-31).",
+   "ex": "Quantum computer కి <b>-273°C</b> దగ్గర (absolute zero) cooling అవసరం."
+  },
+  {
+   "tag": "Defence Industry",
+   "h": "Munish Defence: ₹269 cr ammunition plant in Nellore",
+   "pts": [
+    "Punjab కంపెనీ <b>Munish Defence Solutions</b> – <b>₹269.25 crore</b> greenfield project.",
+    "<b>Duttalur mandal</b>, <b>SPSR Nellore</b> జిల్లాలో <b>250 acres</b>.",
+    "Products: <b>TNT, RDX, HMX, PETN</b>, commercial explosives, ammunition shells; ~<b>250</b> direct jobs.",
+    "<b>SIPB</b> ఆమోదం (22 Oct); Ammunition Cluster లో land."
+   ],
+   "gk": "India లో Defence Industrial Corridors: <b>Uttar Pradesh</b> & <b>Tamil Nadu</b> (2018).",
+   "ex": "SPSR Nellore = <b>Sri Potti Sriramulu</b> Nellore; ఆయన దీక్ష → <b>1953</b> లో Andhra State ఏర్పాటు."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Investment",
+   "h": "Invest Telangana Summit: ₹2.56 lakh cr pledges",
+   "pts": [
+    "Industries Minister <b>D. Sridhar Babu</b>: <b>₹2.56 lakh crore</b> investment commitments, <b>100</b> industrial areas, <b>3 years</b>.",
+    "అంచనా jobs ~<b>96,000</b>; ఎక్కువగా <b>data centres</b> & industrial parks.",
+    "Big ones: Hypervault AI <b>₹70,000 cr</b>, Fortune Hospitality ₹60,181 cr, Amazon Data Services ₹40,000 cr."
+   ],
+   "gk": "TG industrial land agency = <b>TGIIC</b>; single-window policy = <b>TS-iPASS</b> (Act 2014).",
+   "ex": "Same summit లో Warangal <b>Mamnoor Airport</b> target <b>Aug 2028</b> (Kakatiya-style terminal)."
+  },
+  {
+   "tag": "Mining",
+   "h": "Singareni wins Koyagudem-3 coal block",
+   "pts": [
+    "Union <b>Ministry of Coal</b> auction (<b>8 Dec</b>) లో <b>SCCL</b> కి Koyagudem block-3 (Yellandu area).",
+    "Extractable reserves ~<b>837 lakh tonnes</b> (G-13, G-14 grade); ~<b>40 lakh t/year</b>, ~26 years.",
+    "~<b>1,200</b> jobs; ముందు రోజు <b>Sravanapalli</b> opencast block కూడా దక్కింది.",
+    "2022 లో SCCL bid వేయలేదు; private firm mining మొదలుపెట్టలేదు, re-auction."
+   ],
+   "gk": "<b>SCCL</b> = TG Govt <b>51%</b> + Centre <b>49%</b>; HQ <b>Kothagudem</b>.",
+   "ex": "Coal block auctions: <b>Coal Mines (Special Provisions) Act, 2015</b> కింద."
+  }
+ ]
+}
