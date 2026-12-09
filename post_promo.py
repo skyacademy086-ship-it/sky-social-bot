@@ -22,8 +22,10 @@ for p in json.load(open('promo/promos.json')):
         if not tok: break
         r=req(G+st['ig'],{'caption':p['caption'],'access_token':tok}); print('promo caption fix',p['id'],r)
         st['cap_fixed']=r.get('success') and 1 or ('fail:'+json.dumps(r)[:200]); json.dump(done,open(DONE,'w'),indent=1)
+pub=json.load(open('state/posted.json')) if os.path.exists('state/posted.json') else []
 for p in json.load(open('promo/promos.json')):
     if done.get(p['id'],{}).get('ig'): continue
+    if p.get('wait_public') and p['id'] not in pub: continue  # post only once the video is public
     tok=tok or ig_token()
     if not tok: print('promo: no IG token'); break
     c=req(G+f'{IG}/media',{'image_url':RAW+p['image'],'caption':p['caption'],'access_token':tok})
