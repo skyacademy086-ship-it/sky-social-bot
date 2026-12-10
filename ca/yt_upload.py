@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Upload out/<date>/short.mp4 as a private YouTube Short scheduled for <date+1> 06:00 IST; writes out/<date>/manifest.json.
+"""Upload out/<date>/short.mp4 as a private YouTube Short scheduled for <date+1> 08:00 IST (6 AM is the daily long-video slot); writes out/<date>/manifest.json.
 Usage (from ca/): python3 yt_upload.py <date>   Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN."""
 import os,sys,json,datetime,requests
 d=sys.argv[1]; dt=datetime.date.fromisoformat(d); out=f'out/{d}'
-post=(dt+datetime.timedelta(days=1)).isoformat()+'T00:30:00Z'
+post=(dt+datetime.timedelta(days=1)).isoformat()+'T02:30:00Z'
 data=json.load(open(f'data/{d}.json'))
 heads=[x['h'] for k in ('india','ap','tg') for x in data.get(k,[])]
 dl=dt.strftime('%d %b %Y')
