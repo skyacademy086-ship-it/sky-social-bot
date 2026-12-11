@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Post newly public SKY Academy Telugu YouTube videos to Telegram. No YouTube API key needed (public RSS feed).
 Env: TELEGRAM_BOT_TOKEN (required), TELEGRAM_CHAT_ID (default: SKY Academy Telugu), DRY_RUN=1 to skip sending."""
-import os,re,json,sys,urllib.request,urllib.parse,xml.etree.ElementTree as ET
+import datetime,os,re,json,sys,urllib.request,urllib.parse,xml.etree.ElementTree as ET
 CHANNEL_ID='UCngnwxEHMxv7Z6-62aFvWVg'
 CHAT=os.environ.get('TELEGRAM_CHAT_ID','-1002492710276')
 STATE='state/posted.json'
@@ -51,7 +51,9 @@ ATT='attachments.json'; SENT='state/sent_docs.json'
 if os.path.exists(ATT):
     att=json.load(open(ATT)); sent=json.load(open(SENT)) if os.path.exists(SENT) else []
     for v,docs in att.items():
-        if v not in posted: continue
+        if v.startswith('at:'):  # time-scheduled docs: key 'at:<ISO UTC>', sent once that time has passed
+            if datetime.datetime.now(datetime.timezone.utc)<datetime.datetime.fromisoformat(v[3:].replace('Z','+00:00')): continue
+        elif v not in posted: continue
         for d in docs:
             url,cap=(d['url'],d.get('caption','')) if isinstance(d,dict) else (d,'')
             key=v+'|'+url
