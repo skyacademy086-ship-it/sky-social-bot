@@ -51,9 +51,9 @@ ATT='attachments.json'; SENT='state/sent_docs.json'
 if os.path.exists(ATT):
     att=json.load(open(ATT)); sent=json.load(open(SENT)) if os.path.exists(SENT) else []
     for v,docs in att.items():
-        if v.startswith('at:'):  # time-scheduled docs: key 'at:<ISO UTC>', sent once that time has passed
-            if datetime.datetime.now(datetime.timezone.utc)<datetime.datetime.fromisoformat(v[3:].replace('Z','+00:00')): continue
-        elif v not in posted: continue
+        # STRICT RULE (Yusuf 12 Dec 2026): PDFs go out ONLY when their own video is published on YouTube.
+        # No time-scheduled posts, ever.
+        if v not in posted: continue
         for d in docs:
             url,cap=(d['url'],d.get('caption','')) if isinstance(d,dict) else (d,'')
             key=v+'|'+url
