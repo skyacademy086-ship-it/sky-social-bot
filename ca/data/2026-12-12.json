@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-12",
+ "india": [
+  {
+   "tag": "Polity",
+   "h": "President gives assent to Delimitation & Women's Reservation laws",
+   "pts": [
+    "President <b>Droupadi Murmu</b> assent: <b>Constitution (107th Amendment) Act, 2026</b>, <b>Delimitation Act, 2026</b>, UT Laws (Amendment) Act, 2026.",
+    "Lok Sabha max strength <b>543 → 850</b> (states <b>815</b>, UTs <b>35</b>); State Assemblies max <b>500 → 650</b>.",
+    "Lok Sabha, Assemblies లో women కి <b>33%</b> reservation; ~<b>273</b> LS seats women కి.",
+    "<b>Delimitation Commission</b>: Chairperson + <b>12</b> members; కొత్త seats <b>2051</b> వరకు అమల్లో."
+   ],
+   "gk": "Delimitation basis: <b>Article 82</b> (Lok Sabha) & <b>Article 170</b> (Assemblies).",
+   "ex": "Women's reservation first law: <b>106th Amendment, 2023</b> (Nari Shakti Vandan Adhiniyam, <b>Article 334A</b>)."
+  },
+  {
+   "tag": "International Relations",
+   "h": "India and Canada sign mobility and customs agreements in Ottawa",
+   "pts": [
+    "<b>India-Canada Mobility</b> arrangement: professionals, skilled workers, <b>students</b> movement కి framework.",
+    "<b>Customs Mutual Assistance Agreement</b> + <b>AEO</b> Mutual Recognition (CBIC - Canada Border Services Agency).",
+    "<b>FSSAI</b> - Canadian Food Inspection Agency MoU: food safety, food trade.",
+    "PM <b>Modi</b> Canada visit ముందు signing; next G20 Summit: <b>Miami</b>."
+   ],
+   "gk": "Canada capital: <b>Ottawa</b>; currency: <b>Canadian Dollar</b>.",
+   "ex": "<b>FSSAI</b>: <b>FSS Act, 2006</b> కింద; HQ <b>New Delhi</b>."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Awards & Culture",
+   "h": "Nandi Awards (2012-2016) ceremony on 14-15 Dec in Vijayawada",
+   "pts": [
+    "Venue: <b>Dr B.R. Ambedkar Kala Bhavan</b>, <b>Vijayawada</b>.",
+    "<b>14 Dec</b>: Film Nandi Awards; <b>15 Dec</b>: Television Nandi Awards.",
+    "<b>621</b> award recipients, <b>105</b> jury members (film <b>51</b>, TV <b>54</b>).",
+    "<b>2017-2025</b> awards కోసం పెద్ద ceremony January లో plan; organiser <b>APSFTVTDC</b>."
+   ],
+   "gk": "<b>Nandi Awards</b>: AP government ప్రారంభం <b>1964</b>.",
+   "ex": "Nandi = Lord Shiva <b>vahana</b> (bull)."
+  },
+  {
+   "tag": "Economy",
+   "h": "APCRDA roundtable: Amaravati as regional FinTech & financial hub",
+   "pts": [
+    "<b>APCRDA</b> roundtable లో <b>SEBI</b>, <b>NABARD</b>, Union Bank, Federal Bank పాల్గొన్నాయి.",
+    "Single-window investor facilitation, <b>PPP</b>, green/municipal bonds, <b>REITs</b>, <b>InvITs</b> suggestions.",
+    "MSMEs కి collateral-free digital credit, <b>TReDS</b> వినియోగం పెంపు.",
+    "Recommendations <b>Amaravati Economic Region (AER)</b> Plan లో చేర్పు."
+   ],
+   "gk": "<b>SEBI</b>: 1988 ఏర్పాటు, <b>1992</b> statutory; HQ <b>Mumbai</b>.",
+   "ex": "<b>NABARD</b>: <b>12 July 1982</b> ఏర్పాటు (Shivaraman Committee)."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Sports",
+   "h": "Khammam to host Khelo India National Archery Competitions",
+   "pts": [
+    "Venue: <b>Sardar Patel Stadium</b>, <b>Khammam</b>; dates <b>17-21 Dec</b>.",
+    "<b>Ministry of Youth Affairs & Sports</b> + District Sports Authority నిర్వహణ.",
+    "<b>132</b> representatives: <b>64</b> athletes, 20 support staff, 25 technical staff.",
+    "<b>39</b> volunteers, <b>22</b> vehicles ఏర్పాటు."
+   ],
+   "gk": "<b>Khelo India</b> programme ప్రారంభం: <b>2017-18</b>.",
+   "ex": "Archery = <b>Bhutan</b> national sport; world body <b>World Archery</b>, HQ <b>Lausanne</b>."
+  },
+  {
+   "tag": "Administration",
+   "h": "Telangana reshuffles eight IAS officers",
+   "pts": [
+    "<b>Sabyasachi Ghosh</b>: Special Chief Secretary, <b>Transport, Roads & Buildings</b> (+ Revenue FAC).",
+    "<b>Rahul Bojja</b>: Principal Secretary, <b>BC Welfare</b> (+ Tribal Welfare FAC).",
+    "<b>K. Chandrasekhar Reddy</b>: Member Secretary, <b>TGPCB</b>.",
+    "<b>B. Gopi</b>: MD, TG Dairy Development Cooperative Federation (FAC)."
+   ],
+   "gk": "Pollution Control Boards: <b>Water Act, 1974</b> కింద ఏర్పాటు.",
+   "ex": "IAS cadre control: <b>DoPT</b>; <b>Article 312</b> = All India Services."
+  }
+ ]
+}
