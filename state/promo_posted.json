@@ -56,6 +56,7 @@
  },
  "ipFPYeSkMRY": {
   "ig": "18652250680017826",
-  "ig_link": "https://www.instagram.com/p/Dg11PgFjD1u/"
+  "ig_link": "https://www.instagram.com/p/Dg11PgFjD1u/",
+  "cap_fixed": "fail:{\"error\": {\"message\": \"(#3) Unknown method\", \"code\": 3, \"type\": \"OAuthException\", \"fbtrace_id\": \"AU1nrBx2B0AyY3zf6UEyEdy\"}}"
  }
 }
