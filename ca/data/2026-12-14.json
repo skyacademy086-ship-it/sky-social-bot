@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-14",
+ "india": [
+  {
+   "tag": "Defence",
+   "h": "Indigenous LUH completes high-altitude trials above 19,000 ft in Ladakh",
+   "pts": [
+    "<b>HAL</b> (Hindustan Aeronautics Limited) announce: indigenous <b>Light Utility Helicopter (LUH)</b> <b>Leh, Ladakh</b> నుంచి <b>19,000 ft</b> పైన trials complete.",
+    "Payload తో <b>19,600 ft</b> వరకు high-altitude helipads మీద landing సాధించింది.",
+    "Tests: engine power-off <b>autorotation</b>, varying wind flight, sub-zero exposure తర్వాత ground support లేకుండా restart.",
+    "LUH క్రమంగా Army యొక్క <b>Cheetah</b> helicopters ని replace చేస్తుంది."
+   ],
+   "gk": "HAL headquarters: <b>Bengaluru</b>; Siachen-Ladakh లో ఉపయోగించే old helicopters: <b>Cheetah / Chetak</b>.",
+   "ex": "Defence indigenisation: <b>Atmanirbhar Bharat</b> in defence."
+  },
+  {
+   "tag": "Banking & Finance",
+   "h": "Govt launches e-DRT 2.0 for Debt Recovery Tribunals",
+   "pts": [
+    "<b>Finance Ministry</b>: <b>DFS Secretary</b> e-DRT 2.0 platform launch చేశారు.",
+    "<b>DRTs</b> + <b>DRATs</b> కోసం upgraded digital platform: easier <b>e-filing</b>, case information access, online record inspection, <b>MIS</b> reports.",
+    "ఇప్పుడు దేశంలో <b>39 DRTs</b> మరియు <b>5 DRATs</b> (Delhi, Mumbai, Kolkata, Chennai, Allahabad).",
+    "DRTs: <b>RDB Act, 1993</b> కింద; banks <b>Rs 20 lakh</b> పైన debts కి Original Application file చేయవచ్చు."
+   ],
+   "gk": "DRT hear చేసే Acts: <b>RDB Act 1993</b>, <b>SARFAESI Act 2002</b>, <b>IBC</b> (కొన్ని cases).",
+   "ex": "Banking exams: <b>DRT vs DRAT</b> - appeal DRAT కి వెళ్తుంది."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Governance",
+   "h": "Amaravati: 'Local Leadership - Swarna Andhra 2047' conference",
+   "pts": [
+    "<b>Amaravati Parade Grounds</b> లో local representatives conference; <b>CM Naidu</b>, <b>J.P. Nadda</b>, <b>Pawan Kalyan</b> పాల్గొన్నారు.",
+    "<b>359</b> urban local bodies ని growth centres గా develop చేసే plan; rural works <b>Palle Panduga</b> కింద.",
+    "Rural/Urban Development departments ని <b>Rural Prosperity / Urban Prosperity</b> గా rename చేసే ఆలోచన.",
+    "ప్రతినిధులలో <b>56%</b> opportunities women కి; <b>276</b> social communities representation."
+   ],
+   "gk": "Swarna Andhra target year: <b>2047</b>; Local bodies: <b>73rd & 74th Amendment</b>.",
+   "ex": "Panchayati Raj: <b>Article 243</b>; Palle Panduga = AP rural works programme."
+  },
+  {
+   "tag": "History",
+   "h": "Machilipatnam: Potti Sriramulu's renovated statue unveiled",
+   "pts": [
+    "<b>Champa Cheruvu, Machilipatnam</b> లో renovated <b>Potti Sriramulu</b> statue ను Minister <b>Kollu Ravindra</b> unveil చేశారు.",
+    "Statue first unveiled <b>9 May 1956</b>; again <b>31 Oct 1986</b>.",
+    "Telugu identity కోసం sacrifice చేసిన leader; <b>Andhra State</b> formation కి contribute."
+   ],
+   "gk": "Potti Sriramulu: <b>Amarajeevi</b>; fast-unto-death తర్వాత <b>1952</b> లో మరణం.",
+   "ex": "Andhra State: <b>1 Oct 1953</b> (capital <b>Kurnool</b>)."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Budget & Finance",
+   "h": "Telangana seeks Rs 30,000 cr drought aid in pre-Budget meeting",
+   "pts": [
+    "Deputy CM <b>Mallu Bhatti Vikramarka</b>, Union FM <b>Nirmala Sitharaman</b> కి pre-Budget proposals submit (New Delhi).",
+    "<b>El Nino</b> వల్ల 2026 Kharif: <b>365 mandals</b>, <b>31 districts</b> drought; <b>Rs 30,000 crore</b> special aid కోరారు.",
+    "FRBM borrowing limit <b>3% → 3.5%</b> of GSDP కోరారు (2027-28).",
+    "Demands: Hyderabad Metro Phase-II <b>Rs 38,595 crore</b>, IIM Hyderabad, <b>Palamuru-Rangareddy</b> + <b>Pranahita-Chevella</b> national project status."
+   ],
+   "gk": "FRBM Act: <b>2003</b>; Pranahita-Chevella: Godavari tributary Pranahita మీద.",
+   "ex": "State finance: <b>GSDP</b>, FRBM borrowing limit."
+  },
+  {
+   "tag": "Industry",
+   "h": "Olectra rolls out its 5,000th electric bus from Hyderabad",
+   "pts": [
+    "<b>Olectra Greentech</b>: <b>5,000th electric bus</b> - ఇది సాధించిన first Indian e-bus maker.",
+    "<b>150-acre</b> Hyderabad plant; MD <b>Mahesh Babu Subramanian</b> flag off.",
+    "Buses <b>10 states</b>, <b>3 UTs</b>, <b>55+ cities</b> లో నడుస్తున్నాయి.",
+    "<b>800 million km</b> driven, <b>7 లక్షల tonnes</b> CO2 emissions నివారణ."
+   ],
+   "gk": "India EV push: <b>FAME</b> scheme; Make in India (2014).",
+   "ex": "Telangana industry: <b>Hyderabad</b> = EV & aerospace hub."
+  }
+ ]
+}
