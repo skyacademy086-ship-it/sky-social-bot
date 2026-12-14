@@ -2,9 +2,9 @@
 """Post newly public SKY Academy Telugu YouTube videos to Telegram. No YouTube API key needed (public RSS feed).
 Env: TELEGRAM_BOT_TOKEN (required), TELEGRAM_CHAT_ID (default: SKY Academy Telugu), DRY_RUN=1 to skip sending."""
 import datetime,os,re,json,sys,urllib.request,urllib.parse,xml.etree.ElementTree as ET
-CHANNEL_ID='UCngnwxEHMxv7Z6-62aFvWVg'
+CHANNEL_ID=os.environ.get('CHANNEL_ID','UCngnwxEHMxv7Z6-62aFvWVg')
 CHAT=os.environ.get('TELEGRAM_CHAT_ID','-1002492710276')
-STATE='state/posted.json'
+STATE=os.environ.get('STATE','state/posted.json')
 TOKEN=os.environ.get('TELEGRAM_BOT_TOKEN','')
 NS={'a':'http://www.w3.org/2005/Atom','y':'http://www.youtube.com/xml/schemas/2015'}
 def get(url,data=None):
@@ -47,7 +47,7 @@ for v,t in reversed(new):  # oldest first
     if not res.get('ok'): print('send failed',res); sys.exit(1)
     posted.append(v); json.dump(posted,open(STATE,'w'))  # save after each so we never double post
 # --- attachments: PDFs/docs mapped to a video id in attachments.json, sent after that video was posted, once each
-ATT='attachments.json'; SENT='state/sent_docs.json'
+ATT=os.environ.get('ATT','attachments.json'); SENT=os.environ.get('SENT','state/sent_docs.json')
 if os.path.exists(ATT):
     att=json.load(open(ATT)); sent=json.load(open(SENT)) if os.path.exists(SENT) else []
     for v,docs in att.items():
