@@ -29,7 +29,14 @@ def send_photo(b,caption,url):
     parts.append(f'--{bd}--\r\n'.encode())
     r=urllib.request.Request(f'https://api.telegram.org/bot{TOKEN}/sendPhoto',data=b''.join(parts),headers={'Content-Type':'multipart/form-data; boundary='+bd})
     return json.load(urllib.request.urlopen(r,timeout=60))
-feed=ET.fromstring(get(f'https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}'))
+import time
+def getfeed():
+    for u in (f'https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}','https://www.youtube.com/feeds/videos.xml?playlist_id=UU'+CHANNEL_ID[2:]):
+        for _ in range(3):
+            try: return ET.fromstring(get(u))
+            except Exception as e: print('feed retry',u[-24:],e); time.sleep(4)
+    print('feed unavailable, will retry next loop'); sys.exit(0)
+feed=getfeed()
 items=[(e.find('y:videoId',NS).text,e.find('a:title',NS).text) for e in feed.findall('a:entry',NS)]
 os.makedirs('state',exist_ok=True)
 first=not os.path.exists(STATE)
