@@ -70,4 +70,27 @@ if os.path.exists(ATT):
             res=tg('sendDocument',chat_id=CHAT,document=url,caption=cap[:1024])
             if not res.get('ok'): print('doc failed',res); continue
             sent.append(key); json.dump(sent,open(SENT,'w'))
+# --- cross-post (Boss 15 Dec 2026): reasoning videos on the TG YouTube channel go to BOTH Telegram channels.
+# TG pass sets CROSS_CHAT (main chat id); titles matching CROSS_RE (default "reasoning") are also sent there, with their PDFs.
+XCHAT=os.environ.get('CROSS_CHAT')
+if XCHAT and not os.environ.get('DRY_RUN'):
+    XRE=re.compile(os.environ.get('CROSS_RE','reasoning'),re.I)
+    XST=os.environ.get('CROSS_STATE','state/xposted_tg.json'); xp=json.load(open(XST)) if os.path.exists(XST) else []
+    titles=dict(items); main_chat=CHAT; CHAT=XCHAT
+    for v in posted:
+        if v in xp or v not in titles or not XRE.search(titles[v]): continue
+        url=f'https://youtu.be/{v}'; cap=f'{titles[v]}\n\n{url}'[:1024]; b=thumb(v)
+        res=send_photo(b,cap,url) if b else tg('sendMessage',chat_id=CHAT,text=cap,reply_markup=json.dumps({'inline_keyboard':[[{'text':'▶ Watch now','url':url}]]}))
+        if not res.get('ok'): print('xpost failed',res); continue
+        xp.append(v); json.dump(xp,open(XST,'w')); print('xposted',v)
+    XSENT=os.environ.get('CROSS_SENT','state/sent_docs_xtg.json'); xs=json.load(open(XSENT)) if os.path.exists(XSENT) else []
+    if os.path.exists(ATT):
+        for v,docs in json.load(open(ATT)).items():
+            if v not in xp: continue
+            for d in docs:
+                url,cap=(d['url'],d.get('caption','')) if isinstance(d,dict) else (d,'')
+                if v+'|'+url in xs: continue
+                res=tg('sendDocument',chat_id=CHAT,document=url,caption=cap[:1024])
+                if res.get('ok'): xs.append(v+'|'+url); json.dump(xs,open(XSENT,'w'))
+    CHAT=main_chat
 print('done',len(new))

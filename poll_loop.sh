@@ -6,7 +6,7 @@ for i in $(seq 1 "$LOOPS"); do
   git pull -q --rebase || true
   if python3 post_new_videos.py; then ok=1; else ok=0; fi
   # SKY Academy Telangana YT -> SKY TGPSC Telegram (t.me/skytgpsc)
-  CHANNEL_ID=UCNU-vKvz1fN9pcnlGs1Fg-w TELEGRAM_CHAT_ID=-1006050990509 STATE=state/posted_tg.json ATT=attachments_tg.json SENT=state/sent_docs_tg.json python3 post_new_videos.py || true
+  CHANNEL_ID=UCNU-vKvz1fN9pcnlGs1Fg-w TELEGRAM_CHAT_ID=-1006050990509 CROSS_CHAT=-1002492710276 STATE=state/posted_tg.json ATT=attachments_tg.json SENT=state/sent_docs_tg.json python3 post_new_videos.py || true
   python3 post_reels.py || true
   python3 post_ca.py || true
   git config user.name sky-bot; git config user.email bot@users.noreply.github.com
