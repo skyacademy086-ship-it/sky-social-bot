@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-19",
+ "india": [
+  {
+   "tag": "Defence & Tech",
+   "h": "President inaugurates PRATHAM, India's first sovereign military LLM",
+   "pts": [
+    "<b>President Droupadi Murmu</b>: <b>PRATHAM</b> ప్రారంభం — భారత్ తొలి <b>sovereign military LLM</b>.",
+    "<b>10-billion parameter</b> Mixture-of-Experts model; Army <b>EKAM AI</b> platform పై అభివృద్ధి.",
+    "<b>Air-gapped</b> వాతావరణంలో తయారీ; ఖర్చు సుమారు <b>₹50 crore</b>."
+   ],
+   "gk": "<b>LLM</b> = Large Language Model; <b>air-gapped</b> = ఇంటర్నెట్‌కు కనెక్ట్ కాని సురక్షిత వ్యవస్థ.",
+   "ex": "<b>Indian Army</b> ప్రధాన కార్యాలయం = <b>New Delhi</b>; Supreme Commander = <b>రాష్ట్రపతి</b>."
+  },
+  {
+   "tag": "International",
+   "h": "India-Nepal sign direct agreement for 900 MW Arun-3 project",
+   "pts": [
+    "<b>900 MW Arun-3</b> hydro project కు <b>tripartite direct agreement</b> సంతకం (India-Nepal).",
+    "ప్రాజెక్ట్ నిర్మాణం: <b>SJVN</b> అనుబంధ సంస్థ; రుణం <b>₹6,333.45 crore</b>.",
+    "<b>Nepal</b> కు <b>21.9%</b> (<b>197.1 MW</b>) విద్యుత్ <b>25 ఏళ్లు ఉచితం</b>."
+   ],
+   "gk": "<b>Arun</b> నది = <b>Koshi</b> నది ఉపనది; Nepal లోని <b>Sankhuwasabha</b> జిల్లాలో ఉంది.",
+   "ex": "<b>SJVN</b> = Satluj Jal Vidyut Nigam; ప్రధాన కార్యాలయం = <b>Shimla</b>."
+  },
+  {
+   "tag": "Railways",
+   "h": "3rd Vande Bharat pair flagged off on Jammu Tawi–Srinagar route",
+   "pts": [
+    "<b>Ashwini Vaishnaw</b>, <b>Jitendra Singh</b>: <b>Jammu Tawi–Srinagar</b> మార్గంలో <b>3rd Vande Bharat</b> జత ప్రారంభం.",
+    "వారానికి <b>6 రోజులు</b> (బుధవారం తప్ప); <b>Udhampur</b>, <b>Katra</b> లో ఆగుతుంది.",
+    "మొదటి రెండు సర్వీసుల్లో <b>17 లక్షలకు పైగా</b> ప్రయాణికులు."
+   ],
+   "gk": "<b>Vande Bharat</b> = <b>Train 18</b> గా పిలిచే సెమీ-హై స్పీడ్ రైలు; <b>ICF Chennai</b> లో తయారీ.",
+   "ex": "<b>Katra</b> = <b>Vaishno Devi</b> యాత్ర base; <b>Chenab Bridge</b> = ప్రపంచ ఎత్తైన రైల్వే వంతెన."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Environment",
+   "h": "AP: one net-zero model village in every district with IIT Kanpur",
+   "pts": [
+    "<b>CM Chandrababu Naidu</b>: ప్రతి జిల్లాలో <b>ఒక గ్రామం</b> <b>net-zero model</b> గా అభివృద్ధి.",
+    "<b>IIT Kanpur</b> సాంకేతిక సహకారం.",
+    "<b>Swarna Andhra – Swachh Andhra</b> కార్యక్రమంలో <b>Jangareddygudem</b> (Eluru జిల్లా) నుంచి ప్రకటన."
+   ],
+   "gk": "<b>Net-zero</b> = విడుదలయ్యే ఉద్గారాలు = గ్రహించే/తొలగించే ఉద్గారాలు.",
+   "ex": "<b>Swarna Andhra</b> = AP <b>Vision 2047</b> లక్ష్య నినాదం; India Net Zero లక్ష్యం = <b>2070</b>."
+  },
+  {
+   "tag": "Economy",
+   "h": "AP plans Social Stock Exchange under SEBI; Cocoa City in Eluru",
+   "pts": [
+    "<b>Naidu</b>: <b>SEBI</b> పర్యవేక్షణలో <b>Social Stock Exchange</b> ఏర్పాటు ప్రణాళిక.",
+    "<b>Eluru</b> జిల్లాలో <b>Cocoa City</b> అభివృద్ధి.",
+    "<b>Deepam-2</b> LPG సబ్సిడీ: <b>Sankranti, Ugadi, Diwali</b> కు మహిళల ఖాతాల్లో జమ."
+   ],
+   "gk": "<b>Social Stock Exchange</b> = non-profit సంస్థలు నిధులు సేకరించే వేదిక (<b>NSE/BSE</b> కింద, SEBI నియంత్రణ).",
+   "ex": "<b>Deepam</b> పథకం = మహిళలకు <b>ఉచిత LPG సిలిండర్లు</b>; Eluru = AP లోని జిల్లా."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Education",
+   "h": "Telangana: one Young India Integrated Residential School per district",
+   "pts": [
+    "<b>CM Revanth Reddy</b>: <b>Young India Integrated Residential Schools</b> నిర్మాణం వేగవంతం చేయాలని ఆదేశం.",
+    "లక్ష్యం: వచ్చే విద్యా సంవత్సరం నుంచి ప్రతి జిల్లాలో <b>ఒక integrated school</b>.",
+    "ప్రభుత్వ పాఠశాలల్లో <b>enrolment</b> పెరిగిందని సీఎం వెల్లడి."
+   ],
+   "gk": "<b>Integrated Residential School</b> = ఒకే campus లో ఇంటిగ్రేటెడ్ వసతి + విద్య.",
+   "ex": "విద్య హక్కు = <b>Art 21A</b>; <b>RTE Act</b> = <b>2009</b>."
+  }
+ ]
+}
