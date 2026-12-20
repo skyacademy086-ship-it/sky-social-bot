@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-20",
+ "india": [
+  {
+   "tag": "Parliament",
+   "h": "Parliament Winter Session 2026: 21 to 30 December, 7 sittings",
+   "pts": [
+    "<b>Winter Session</b> <b>21 Dec</b> న మొదలై <b>30 Dec</b> వరకు; మొత్తం <b>7 sittings</b>.",
+    "<b>Opposition</b> <b>SIR</b> (voter list revision) మరియు <b>tribal rights</b> పై చర్చ కోరుతోంది.",
+    "ప్రభుత్వం కొన్ని <b>bills</b> ను చర్చకు జాబితా చేసింది."
+   ],
+   "gk": "<b>Article 85</b>: Parliament సమావేశాలను <b>రాష్ట్రపతి</b> పిలుస్తారు; సంవత్సరంలో <b>2 సెషన్ల</b> మధ్య గరిష్ట గ్యాప్ <b>6 నెలలు</b>.",
+   "ex": "<b>Parliament</b> = <b>Lok Sabha + Rajya Sabha + రాష్ట్రపతి</b>; Budget, Monsoon, Winter = <b>3 regular sessions</b>."
+  },
+  {
+   "tag": "Defence & Border",
+   "h": "India summons Pakistani diplomat over Punjab border infiltration",
+   "pts": [
+    "<b>MEA</b>: <b>Ferozepur</b> (Punjab) లో <b>17 Dec</b> న చొరబాటుదారుడిని <b>BSF</b> కాల్చి చంపింది.",
+    "అతడు <b>180 m</b> లోపలికి వచ్చి BSF పై కాల్పులు జరిపాడు; <b>weapons, narcotics</b> స్వాధీనం.",
+    "భారత్ <b>Pakistani diplomat</b> కు నిరసన తెలిపింది; పాక్ కూడా <b>Deputy High Commissioner</b> ను పిలిచింది."
+   ],
+   "gk": "<b>BSF</b> = Border Security Force (1965); భారత్-పాక్ సరిహద్దు పొడవు సుమారు <b>3,323 km</b>.",
+   "ex": "<b>MEA</b> మంత్రి = <b>S. Jaishankar</b>; <b>BSF</b> ప్రధాన కార్యాలయం = <b>New Delhi</b>."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Energy & Environment",
+   "h": "Kurnool to turn 750 tonnes of waste into 15 MW green power",
+   "pts": [
+    "<b>Kurnool Municipal Corporation</b>: <b>Gargeyapuram</b> లో <b>15 acres</b> లో waste-to-energy ప్లాంట్.",
+    "రోజుకు సుమారు <b>1,000 tonnes</b> waste; <b>750 tonnes</b> తో <b>15 MW</b> విద్యుత్.",
+    "ఖర్చు <b>₹330 crore</b> (<b>PPP</b>); Japan <b>JFE Engineering</b> సాంకేతికత; <b>2028</b> లక్ష్యం."
+   ],
+   "gk": "<b>Waste-to-energy</b> = చెత్తను కాల్చి <b>steam</b> తో turbine తిప్పి కరెంటు తయారీ.",
+   "ex": "<b>NREDCAP</b> = New & Renewable Energy Development Corporation of AP."
+  },
+  {
+   "tag": "Science & Tech",
+   "h": "Quantum Leap Day in Vijayawada on 21 Dec: 10-qubit processor, 24 MoUs",
+   "pts": [
+    "<b>CM Chandrababu Naidu</b> <b>21 Dec</b> న <b>Vijayawada</b> లో <b>Quantum Leap Day</b> కు హాజరు.",
+    "<b>10-qubit</b> indigenous superconducting quantum processor సహా <b>17</b> innovations.",
+    "<b>24 organizations</b> MoUs; <b>Nidamarru</b> లో <b>8.5 acres</b> లో Quantum & AI University (<b>₹730.7 crore</b>)."
+   ],
+   "gk": "<b>Qubit</b> = quantum computer లో సమాచార ప్రాథమిక యూనిట్ (0 మరియు 1 ఒకేసారి).",
+   "ex": "<b>Amaravati Quantum Valley</b> = AP లో quantum computing hub; IBM-TCS భాగస్వామ్యం."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Health",
+   "h": "WHO: 7 Nipah cases in Telangana, first ever reported in the state",
+   "pts": [
+    "<b>WHO</b> Disease Outbreak News: <b>Jagtial, Karimnagar</b> జిల్లాల్లో <b>7 confirmed Nipah</b> cases.",
+    "<b>2 Dec నుండి 16 Dec</b> మధ్య; వారిలో <b>5 మంది</b> మరణించారు; వయసు <b>25 నుండి 52</b>.",
+    "<b>Telangana</b> లో Nipah cases నమోదవడం ఇదే <b>తొలిసారి</b>; WHO risk = <b>Low</b>."
+   ],
+   "gk": "<b>Nipah virus</b> = <b>zoonotic</b> వైరస్; వాహకం <b>fruit bats (Pteropus)</b>; ముందు Kerala, West Bengal లో నమోదు.",
+   "ex": "<b>WHO</b> ప్రధాన కార్యాలయం = <b>Geneva</b>; Nipah తొలిసారి <b>1998</b> లో <b>Malaysia</b> లో."
+  },
+  {
+   "tag": "Politics & Governance",
+   "h": "Telangana Assembly winter session from 21 Dec",
+   "pts": [
+    "<b>Assembly</b> మరియు <b>Council</b> <b>21 Dec</b> ఉదయం <b>10 am</b> కు <b>Public Gardens</b> లో.",
+    "సెషన్ <b>4 నుండి 5 రోజులు</b> ఉండే అవకాశం; <b>El Nino</b>, <b>Nasha Mukt Bharat</b>, <b>Khelo India</b> చర్చలు.",
+    "<b>Delimitation Act</b> కు వ్యతిరేక resolution; <b>Hate Speech Bill 2026</b> రావచ్చు."
+   ],
+   "gk": "<b>Hyderabad</b> లో <b>Public Gardens</b> వద్దే Telangana Assembly భవనం ఉంది.",
+   "ex": "<b>Article 174</b>: Governor సమావేశాలను పిలుస్తారు; Telangana ఏర్పాటు = <b>2 June 2014</b>."
+  }
+ ]
+}
