@@ -55,7 +55,8 @@ for v,t in reversed(new):  # oldest first
     posted.append(v); json.dump(posted,open(STATE,'w'))  # save after each so we never double post
 # --- attachments: PDFs/docs mapped to a video id in attachments.json, sent after that video was posted, once each
 ATT=os.environ.get('ATT','attachments.json'); SENT=os.environ.get('SENT','state/sent_docs.json')
-if os.path.exists(ATT):
+PDF_OFF=os.path.exists('pdf_off')  # Boss 22 Dec: no PDFs to Telegram until he says otherwise
+if os.path.exists(ATT) and not PDF_OFF:
     att=json.load(open(ATT)); sent=json.load(open(SENT)) if os.path.exists(SENT) else []
     for v,docs in att.items():
         # STRICT RULE (Yusuf 12 Dec 2026): PDFs go out ONLY when their own video is published on YouTube.
@@ -84,7 +85,7 @@ if XCHAT and not os.environ.get('DRY_RUN'):
         if not res.get('ok'): print('xpost failed',res); continue
         xp.append(v); json.dump(xp,open(XST,'w')); print('xposted',v)
     XSENT=os.environ.get('CROSS_SENT','state/sent_docs_xtg.json'); xs=json.load(open(XSENT)) if os.path.exists(XSENT) else []
-    if os.path.exists(ATT):
+    if os.path.exists(ATT) and not PDF_OFF:
         for v,docs in json.load(open(ATT)).items():
             if v not in xp: continue
             for d in docs:
