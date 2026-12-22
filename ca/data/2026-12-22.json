@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-22",
+ "india": [
+  {
+   "tag": "Housing",
+   "h": "5,783 vacant govt houses turned into rental housing for the urban poor",
+   "pts": [
+    "<b>Rajya Sabha</b> లో <b>MoS Housing Tokhan Sahu</b> రాత పూర్వక సమాధానం: <b>5,783</b> ప్రభుత్వ <b>vacant houses</b> ను <b>ARHCs</b> గా మార్చారు.",
+    "<b>Model-2</b> లో <b>83,298</b> కొత్త units ఆమోదం; <b>40,630</b> పూర్తయి <b>occupied</b>.",
+    "లక్ష్యం: <b>migrant workers</b>, <b>urban poor</b>, <b>informal sector</b> కార్మికులకు అద్దె ఇళ్ళు."
+   ],
+   "gk": "<b>ARHC</b> అనేది <b>PMAY-Urban</b> sub-scheme; <b>July 2020</b> లో ప్రారంభమైంది.",
+   "ex": "<b>ARHC</b> = <b>Affordable Rental Housing Complexes</b>; <b>PMAY-U 2.0</b> లోనూ కొనసాగుతోంది."
+  },
+  {
+   "tag": "Sports",
+   "h": "National Sports Board seeks public comments on draft recognition rules",
+   "pts": [
+    "<b>National Sports Board</b> <b>National Sports Bodies</b> గుర్తింపు, renewal కు <b>draft regulations</b> విడుదల చేసింది.",
+    "<b>NOC</b>, <b>NPC</b>, <b>National Sports Federations</b> కు <b>governance</b>, <b>elections</b>, <b>anti-doping</b> నియమాలు ఉన్నాయి.",
+    "<b>Public comments</b> చివరి తేదీ <b>14 Jan 2027</b>."
+   ],
+   "gk": "ఇది <b>National Sports Governance Act, 2025</b> కింద తయారైంది.",
+   "ex": "<b>Sports Ministry</b> = <b>Ministry of Youth Affairs and Sports</b>; <b>NOC</b> = National Olympic Committee."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Elections",
+   "h": "AP final electoral roll published: 3.78 crore voters",
+   "pts": [
+    "<b>22 Dec</b> న <b>AP final electoral roll</b> విడుదల; మొత్తం <b>3,78,10,059</b> voters.",
+    "<b>SIR</b> తర్వాత <b>38.17 lakh</b> తగ్గింది; <b>9.62 lakh</b> కొత్త పేర్లు చేరాయి.",
+    "<b>Kurnool</b> లో ఎక్కువ (<b>18.64 lakh</b>), <b>Polavaram</b> లో తక్కువ (<b>2.44 lakh</b>) voters."
+   ],
+   "gk": "<b>Election Commission</b> ను <b>Article 324</b> ఏర్పాటు చేస్తుంది.",
+   "ex": "<b>AP CEO</b> = <b>Vivek Yadav</b>; <b>SIR</b> = <b>Special Intensive Revision</b>."
+  },
+  {
+   "tag": "Health",
+   "h": "Free medicines at AP govt hospitals rise to 757",
+   "pts": [
+    "<b>Health Minister Satya Kumar Yadav</b> ఉచిత మందుల జాబితాను <b>708</b> నుంచి <b>757</b> కు పెంచారు.",
+    "<b>Biennial revision</b> లో భాగంగా <b>22 Dec</b> న ఆమోదం.",
+    "ప్రభుత్వ <b>hospitals</b> లో రోగులకు ఉచితంగా అందుతాయి."
+   ],
+   "gk": "<b>Public Health</b> రాష్ట్ర జాబితా (<b>State List</b>) అంశం.",
+   "ex": "<b>AP Health Minister</b> = <b>Satya Kumar Yadav</b>."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Sports",
+   "h": "Telangana's best-ever Khelo India Youth Games: 52 medals",
+   "pts": [
+    "<b>Khelo India Youth Games</b> <b>22 Dec</b> న ముగిశాయి; <b>Telangana</b> కు <b>52 medals</b>, వాటిలో <b>12 gold</b>.",
+    "<b>10th place</b>; ఇదే రాష్ట్రానికి <b>best-ever</b> ప్రదర్శన.",
+    "<b>Maharashtra</b> వరుసగా <b>4th</b> సారి overall title గెలిచింది."
+   ],
+   "gk": "<b>Khelo India</b> కార్యక్రమం <b>Sports Ministry</b> ఆధ్వర్యంలో జరుగుతుంది.",
+   "ex": "<b>Khelo India Youth Games</b> లక్ష్యం: యువ క్రీడాకారుల <b>talent</b> గుర్తింపు."
+  },
+  {
+   "tag": "Elections",
+   "h": "Sangareddy loses 2.84 lakh voters after SIR",
+   "pts": [
+    "<b>Sangareddy</b> జిల్లాలో <b>SIR</b> తర్వాత <b>2.84 lakh</b> voters తొలగింపు.",
+    "<b>Patancheru</b> లో అత్యధికంగా <b>1.29 lakh</b> deletions.",
+    "జిల్లా తుది ఓటర్లు <b>11.72 lakh</b>; <b>Collector Prateek Jain</b> వెల్లడించారు."
+   ],
+   "gk": "<b>Sangareddy</b> జిల్లా కేంద్రం <b>Sangareddy</b>; <b>Manjira</b> నది ఇక్కడ ప్రవహిస్తుంది.",
+   "ex": "<b>Voter list</b> ను <b>Election Commission</b> సవరిస్తుంది (<b>SIR</b>)."
+  }
+ ]
+}
