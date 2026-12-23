@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-23",
+ "india": [
+  {
+   "tag": "Parliament",
+   "h": "Parliament passes bill shielding Delhi slums from punitive action",
+   "pts": [
+    "<b>Delhi slums</b>, <b>unauthorised structures</b> పై <b>punitive action</b> నుంచి రక్షణ ఇచ్చే బిల్లును <b>Parliament</b> ఆమోదించింది.",
+    "<b>Rajya Sabha</b> లో <b>22 Dec</b> న, <b>Lok Sabha</b> లో <b>23 Dec</b> న ఆమోదం.",
+    "అదే రోజు <b>Appropriation (No. 4) Bill, 2026</b> కూడా ఆమోదం పొందింది (అదనపు ఖర్చుల కోసం)."
+   ],
+   "gk": "<b>Appropriation Bill</b> ద్వారా <b>Consolidated Fund of India</b> నుంచి ఖర్చుకు అనుమతి లభిస్తుంది (<b>Article 114</b>).",
+   "ex": "<b>Money-related bills</b> లో <b>Appropriation Bill</b> ఒకటి; <b>Parliament</b> ఆమోదం తప్పనిసరి."
+  },
+  {
+   "tag": "Index",
+   "h": "India climbs 9 places to 31st in Travel and Tourism Development Index 2026",
+   "pts": [
+    "<b>Travel and Tourism Development Index 2026</b> లో భారత్ <b>9 స్థానాలు</b> ఎగబాకి <b>31st</b> ర్యాంక్.",
+    "<b>South Asia</b> లో అత్యధిక ర్యాంక్ ఉన్న ఆర్థిక వ్యవస్థ భారత్.",
+    "భారత్ స్కోరు <b>4.3%</b> పెరిగింది."
+   ],
+   "gk": "<b>Travel and Tourism Development Index</b> ను <b>World Economic Forum</b> ప్రచురిస్తుంది.",
+   "ex": "<b>Index</b> పేరు, ప్రచురించే సంస్థ, భారత్ ర్యాంక్ — ఈ మూడూ exam లో తరచూ అడుగుతారు."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Education",
+   "h": "AP to hire 3,000 more teachers and bring Bodhan AI tutor to govt schools",
+   "pts": [
+    "<b>22 Dec</b> న <b>Yemmiganur (Kurnool)</b> లో <b>Mega Parent-Teacher Meeting 5.0</b> లో <b>CM Chandrababu Naidu</b> ప్రకటన.",
+    "<b>DSC</b> ద్వారా <b>3,000</b> మరిన్ని టీచర్ పోస్టులు భర్తీ చేస్తారు.",
+    "<b>Bodhan AI Tutor</b> ను <b>smart boards</b> ద్వారా అన్ని ప్రభుత్వ పాఠశాలల్లో <b>June 2027</b> నుంచి ప్రవేశపెడతారు."
+   ],
+   "gk": "<b>Education</b> అనేది <b>Concurrent List</b> అంశం (<b>42nd Amendment, 1976</b> తర్వాత).",
+   "ex": "<b>AP Education Minister</b> = <b>Nara Lokesh</b>; ఇప్పటికే ఉన్న పథకాలు: <b>Thalliki Vandanam</b>, <b>Mission March</b>."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Agriculture",
+   "h": "National Farmers' Day: CM Revanth Reddy pledges to strengthen agriculture",
+   "pts": [
+    "<b>23 Dec</b> <b>National Farmers' Day (Kisan Diwas)</b> సందర్భంగా <b>CM Revanth Reddy</b> సందేశం.",
+    "వ్యవసాయ రంగాన్ని మరింత బలోపేతం చేస్తామని హామీ.",
+    "<b>El Niño</b> వల్ల వర్షపాతం ప్రభావితమై <b>drought</b> పరిస్థితులు ఉన్నాయని, రైతులు అప్రమత్తంగా ఉండాలని సూచన."
+   ],
+   "gk": "<b>Kisan Diwas</b> మాజీ ప్రధాని <b>Chaudhary Charan Singh</b> జయంతి (<b>23 Dec</b>) రోజున జరుపుతారు.",
+   "ex": "<b>Agriculture</b> రాష్ట్ర జాబితా (<b>State List</b>) అంశం."
+  },
+  {
+   "tag": "Sports",
+   "h": "Telangana announces Rs 6 crore cash award for Olympic gold winners",
+   "pts": [
+    "<b>Assembly</b> లో sports చర్చ సందర్భంగా <b>CM Revanth Reddy</b> ప్రకటన.",
+    "<b>Olympic gold</b> గెలిచిన రాష్ట్ర క్రీడాకారులకు <b>₹6 crore</b> నగదు బహుమతి.",
+    "ప్రతిభావంతులైన క్రీడాకారులకు <b>ప్రభుత్వ ఉద్యోగాలు</b> కూడా ఇస్తామని చెప్పారు."
+   ],
+   "gk": "<b>Olympics 2036</b> ఆతిథ్యం కోసం భారత్ బిడ్ ఆలోచనను <b>PM Modi</b> ప్రస్తావించారు.",
+   "ex": "<b>Sports</b> రాష్ట్ర జాబితా అంశం; కేంద్ర కార్యక్రమం <b>Khelo India</b>."
+  }
+ ]
+}
