@@ -61,10 +61,12 @@
  },
  "XMAS25_AM": {
   "ig": "18135604015830994",
-  "ig_link": "https://www.instagram.com/p/DhWLUewDc5-/"
+  "ig_link": "https://www.instagram.com/p/DhWLUewDc5-/",
+  "cap_fixed": "fail:{\"error\": {\"message\": \"(#3) Unknown method\", \"code\": 3, \"type\": \"OAuthException\", \"fbtrace_id\": \"ArdaYZnivCe9uMxmKf8h7nV\"}}"
  },
  "VEERA_EO_40": {
   "ig": "18125084186001244",
-  "ig_link": "https://www.instagram.com/p/DhWLVvrDQj9/"
+  "ig_link": "https://www.instagram.com/p/DhWLVvrDQj9/",
+  "cap_fixed": "fail:{\"error\": {\"message\": \"(#3) Unknown method\", \"code\": 3, \"type\": \"OAuthException\", \"fbtrace_id\": \"AvxXLOADQ6b8IX2IGrsN4Se\"}}"
  }
 }
