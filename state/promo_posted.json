@@ -76,6 +76,7 @@
  },
  "XMAS25_PM": {
   "ig": "18232944139337118",
-  "ig_link": "https://www.instagram.com/p/DhX50XZD_Yb/"
+  "ig_link": "https://www.instagram.com/p/DhX50XZD_Yb/",
+  "cap_fixed": "fail:{\"error\": {\"message\": \"(#3) Unknown method\", \"code\": 3, \"type\": \"OAuthException\", \"fbtrace_id\": \"ADx9cTdVApGjoNP09bsxJ4f\"}}"
  }
 }
