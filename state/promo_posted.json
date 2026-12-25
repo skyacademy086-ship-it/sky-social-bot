@@ -71,6 +71,7 @@
  },
  "TG08_LAUNCH": {
   "ig": "17964939024297297",
-  "ig_link": "https://www.instagram.com/p/DhW012snaCf/"
+  "ig_link": "https://www.instagram.com/p/DhW012snaCf/",
+  "cap_fixed": "fail:{\"error\": {\"message\": \"(#3) Unknown method\", \"code\": 3, \"type\": \"OAuthException\", \"fbtrace_id\": \"AeIYSNrpfue2kCzuPLlUzS1\"}}"
  }
 }
