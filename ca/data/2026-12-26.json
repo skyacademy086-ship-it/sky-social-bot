@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-26",
+ "india": [
+  {
+   "tag": "Governance",
+   "h": "6th National Conference of Chief Secretaries",
+   "pts": [
+    "<b>26–27 Dec</b>, New Delhi లో PM <b>Narendra Modi</b> అధ్యక్షతన conference.",
+    "Main theme: <b>Viksit Rajya for Viksit Bharat @2047</b>.",
+    "Mining, Technology in Governance, linear infrastructure projects పై చర్చ."
+   ],
+   "gk": "ఈ conference <b>2022</b> లో మొదలైంది; మొదటిది <b>Dharamshala</b> లో జరిగింది.",
+   "ex": "Participants: అన్ని States/UTs <b>Chief Secretaries</b>, <b>NITI Aayog</b> అధికారులు."
+  },
+  {
+   "tag": "Sports",
+   "h": "Sourav Kothari wins Asian Billiards title",
+   "pts": [
+    "Bangkok final లో <b>Sourav Kothari</b> Myanmar ఆటగాడిని <b>4-2</b> తో ఓడించారు.",
+    "ఒకే ఏడాదిలో <b>World, Asian, National</b> titles (treble) పూర్తి చేశారు.",
+    "ఈ treble సాధించిన <b>రెండో Indian</b> ఆయన."
+   ],
+   "gk": "ఇంతకుముందు ఈ treble సాధించిన Indian <b>Pankaj Advani</b>.",
+   "ex": "Venue: <b>Bangkok</b>; Kothari స్వస్థలం <b>Kolkata</b>."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Health",
+   "h": "Sanjeevani programme across AP from 23 Jan",
+   "pts": [
+    "Kadapa జిల్లా <b>B Kodur</b> సభలో CM <b>Chandrababu Naidu</b> ప్రకటన.",
+    "<b>23 January 2027</b> నుంచి రాష్ట్రవ్యాప్తంగా అమలు.",
+    "<b>Health chariots</b> ద్వారా <b>41 రకాల tests</b>, digital health cards లో records."
+   ],
+   "gk": "Programme focus: <b>preventive healthcare</b>, సమయానికి treatment.",
+   "ex": "Sanjeevani = AP <b>digital health card</b> ఆధారిత health programme."
+  },
+  {
+   "tag": "State",
+   "h": "Nadi-Pennidhi calendar 2027 released",
+   "pts": [
+    "CM <b>Chandrababu Naidu</b> AP Legislature 2027 calendar, diary ఆవిష్కరించారు.",
+    "పేరు <b>Nadi-Pennidhi</b> (నదులు - విలువైన నిధులు).",
+    "Rivers interlinking తో <b>drought-proof</b> రాష్ట్రం లక్ష్యమని చెప్పారు."
+   ],
+   "gk": "AP Assembly Speaker <b>Ayyanna Patrudu</b>; Deputy Speaker <b>Raghurama Krishnam Raju</b>.",
+   "ex": "<b>Vamsadhara, Nagavali, Champavati</b> ఉత్తరాంధ్ర నదులు."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Water",
+   "h": "Hyderabad braces for El Niño water stress",
+   "pts": [
+    "Water Board <b>HMWSSB</b>: వచ్చే <b>6 నెలలు critical</b> అని హెచ్చరిక.",
+    "<b>Singur, Manjira</b> supply తగ్గుతోంది; <b>Krishna, Godavari</b> నీటితో భర్తీ.",
+    "Green tankers పెంపు, water conservation పై అవగాహన కార్యక్రమాలు."
+   ],
+   "gk": "<b>El Niño</b> = Pacific సముద్ర ఉపరితలం వేడెక్కడం; India లో <b>monsoon బలహీనం</b> కావచ్చు.",
+   "ex": "HMWSSB = <b>Hyderabad Metropolitan Water Supply and Sewerage Board</b>."
+  },
+  {
+   "tag": "Programme",
+   "h": "Rs 30,000 crore 'Praja Balam' plan",
+   "pts": [
+    "ప్రతిపాదిత programme <b>15 January</b> నుంచి <b>12 June</b> వరకు.",
+    "Agriculture కి సుమారు <b>₹10,000 crore</b>, Housing కి <b>₹5,430 crore</b> (tentative).",
+    "El Niño దృష్ట్యా paddy నుంచి <b>తక్కువ నీటి పంటల</b> వైపు మళ్లింపు."
+   ],
+   "gk": "<b>Drip irrigation</b>: వేర్ల దగ్గర బొట్టుబొట్టుగా నీరు, నీటి ఆదా.",
+   "ex": "Telangana CM: <b>A. Revanth Reddy</b>; ప్రతి MLA కి <b>₹10 crore</b> constituency fund."
+  }
+ ]
+}
