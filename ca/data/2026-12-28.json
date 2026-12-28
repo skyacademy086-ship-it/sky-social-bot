@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-28",
+ "india": [
+  {
+   "tag": "Parliament",
+   "h": "Motor Vehicles (Amendment) Bill, 2026",
+   "pts": [
+    "<b>28 Dec</b> న <b>Nitin Gadkari</b> Lok Sabha లో bill ప్రవేశపెట్టారు.",
+    "Traffic violations కు <b>points system</b>: limit దాటితే licence suspend/cancel కావచ్చు.",
+    "<b>16+</b> వయసు వారు <b>1,500 W, 40 kmph</b> లోపు electric two-wheelers నడపవచ్చని ప్రతిపాదన."
+   ],
+   "gk": "<b>Motor Vehicles Act 1988</b> కు పెద్ద సవరణ <b>2019</b> లో జరిగింది.",
+   "ex": "ఇది ఇంకా <b>Bill</b> మాత్రమే; చట్టం కాలేదు."
+  },
+  {
+   "tag": "Space",
+   "h": "Gaganyaan G1 Orbital Module clears tests",
+   "pts": [
+    "<b>27 Dec</b> న Bengaluru <b>UR Rao Satellite Centre</b> లో environmental tests పూర్తి.",
+    "Thermovac tests: <b>-30°C నుంచి +50°C</b> వరకు vacuum లో పరీక్ష.",
+    "G1 <b>uncrewed</b> mission; launch target <b>2027 Q1</b>."
+   ],
+   "gk": "<b>ISRO</b> HQ <b>Bengaluru</b>; launch centre <b>Sriharikota</b> (Andhra Pradesh).",
+   "ex": "Gaganyaan = India's first <b>human spaceflight</b> programme."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Technology",
+   "h": "AP launches AI Living Labs platform",
+   "pts": [
+    "CM <b>Chandrababu Naidu</b> <b>28 Dec</b> న Amaravati Secretariat లో ప్రారంభించారు.",
+    "<b>Class 6</b> నుంచి free AI courses, shared computing, mentorship.",
+    "Students, startups, researchers, industry, government departments కు <b>ఒకే platform</b>."
+   ],
+   "gk": "Platform ను <b>Real Time Governance Society (RTGS)</b> పర్యవేక్షణలో రూపొందించారు.",
+   "ex": "Registration portal: <b>ailivinglabs.ap.gov.in</b>"
+  },
+  {
+   "tag": "Award",
+   "h": "AP shines at 7th National Water Awards",
+   "pts": [
+    "<b>Jal Sanchay Jan Bhagidari</b> category లో AP దేశంలో <b>1వ స్థానం</b>.",
+    "Best Urban Local Body (South Zone): <b>Nellore Municipal Corporation</b>.",
+    "Water resource management లో <b>Annamayya</b> జిల్లాకు 1వ స్థానం (South Zone)."
+   ],
+   "gk": "National Water Awards ను <b>Ministry of Jal Shakti</b> ఇస్తుంది.",
+   "ex": "Ceremony: <b>Vigyan Bhavan</b>, New Delhi."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Award",
+   "h": "Adilabad wins national water award again",
+   "pts": [
+    "<b>Jal Sanchay-Jan Bhagidari</b> award వరుసగా <b>2వ సారి</b>.",
+    "<b>28 Dec</b> న New Delhi లో Union Minister <b>C.R. Patil</b> ప్రదానం చేశారు.",
+    "<b>₹2 crore</b> cash award; Collector <b>Rajarshi Shah</b> స్వీకరించారు."
+   ],
+   "gk": "<b>Ministry of Jal Shakti</b> <b>2019</b> లో ఏర్పడింది.",
+   "ex": "Theme: ప్రజల భాగస్వామ్యంతో <b>water conservation</b>."
+  },
+  {
+   "tag": "Agriculture",
+   "h": "Telangana to join PM Fasal Bima Yojana",
+   "pts": [
+    "వచ్చే <b>Kharif season</b> నుంచి అమలు చేస్తామని Assembly లో మంత్రి ప్రకటన.",
+    "ఇప్పటివరకు <b>365 mandals</b> drought-hit గా ప్రకటన.",
+    "తక్కువ వర్షపాతంతో సుమారు <b>13 lakh acres</b> సాగు కాలేదు."
+   ],
+   "gk": "<b>PMFBY</b> <b>2016</b> లో ప్రారంభం. Farmer premium: Kharif <b>2%</b>, Rabi <b>1.5%</b>.",
+   "ex": "Commercial/horticulture crops premium: <b>5%</b>."
+  }
+ ]
+}
