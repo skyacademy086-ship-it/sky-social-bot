@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-29",
+ "india": [
+  {
+   "tag": "Defence",
+   "h": "Advanced Pinaka rocket flight test success",
+   "pts": [
+    "<b>29 Dec</b> న <b>DRDO</b> advanced Pinaka Long Range Guided Rocket ను test చేసింది.",
+    "Test venue: <b>Integrated Test Range, Chandipur</b> (Odisha).",
+    "<b>Maximum range</b> లో Army requirements ను చేరుకుంది."
+   ],
+   "gk": "<b>Pinaka</b> స్వదేశీ <b>multi-barrel rocket launcher</b> system.",
+   "ex": "Pinaka = Lord <b>Shiva</b> విల్లు పేరు."
+  },
+  {
+   "tag": "Appointment",
+   "h": "Sunil Kumar Singh is the new CBDT Chairman",
+   "pts": [
+    "<b>1991</b> batch <b>IRS</b> officer ను <b>29 Dec</b> న నియమించారు.",
+    "<b>Ravi Agrawal</b> స్థానంలో బాధ్యతలు.",
+    "<b>1 January 2027</b> లేదా ఆ తర్వాత charge తీసుకుంటారు."
+   ],
+   "gk": "<b>CBDT</b> = Central Board of Direct Taxes; <b>Finance Ministry</b> Revenue Department కింద ఉంటుంది.",
+   "ex": "Direct taxes: <b>Income Tax, Corporation Tax</b>."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Police",
+   "h": "AP crime rate falls 11.2% in 2026",
+   "pts": [
+    "Cases: <b>1,03,214</b> (2025) నుంచి <b>91,673</b> (2026) కు తగ్గాయి.",
+    "Crimes against women <b>14%</b>, road fatalities <b>4.2%</b> తగ్గాయి.",
+    "Cybercrime complaints మాత్రం <b>20%</b> పెరిగాయి."
+   ],
+   "gk": "AP <b>DGP</b>: <b>Harish Kumar Gupta</b>. Anti-drug unit పేరు <b>EAGLE</b>.",
+   "ex": "2027 plan: <b>Operation TRISHUL</b> (drugs, women and child safety, roads)."
+  },
+  {
+   "tag": "Industry",
+   "h": "Reliance food park at Orvakal to expand",
+   "pts": [
+    "Reliance Consumer Products (<b>RCPL</b>) cost <b>₹2,233.02 crore</b> కు పెరిగింది.",
+    "ముందటి outlay కంటే <b>₹1,425 crore</b> అదనం.",
+    "<b>1,100</b> direct jobs అంచనా."
+   ],
+   "gk": "<b>Orvakal</b> <b>Kurnool</b> జిల్లాలో ఉంది.",
+   "ex": "Products: biscuits, noodles, chocolates, atta మొదలైనవి."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Assembly",
+   "h": "Separate SC and ST Commissions for Telangana",
+   "pts": [
+    "<b>29 Dec</b> న Assembly <b>రెండు Bills</b> pass చేసింది.",
+    "ఇప్పటి <b>joint SC/ST Commission</b> స్థానంలో <b>రెండు వేర్వేరు</b> Commissions.",
+    "వీటికి <b>civil court powers</b>: summons, records, complaints."
+   ],
+   "gk": "National level: SC Commission <b>Article 338</b>, ST Commission <b>Article 338A</b>.",
+   "ex": "<b>89th Amendment (2003)</b> తో National Commissions వేరయ్యాయి."
+  },
+  {
+   "tag": "Transport",
+   "h": "EV road tax exemption extended to 2027",
+   "pts": [
+    "100% road tax exemption <b>31 December 2027</b> వరకు పొడిగింపు.",
+    "Minister <b>Ponnam Prabhakar</b> Assembly లో ప్రకటించారు.",
+    "State లో EVs: <b>3,99,127</b> (November 2026 నాటికి)."
+   ],
+   "gk": "అసలు exemption <b>GO Ms No. 41</b> (January 2024) ద్వారా వచ్చింది.",
+   "ex": "అంచనా revenue loss సుమారు <b>₹2,577 crore</b>."
+  }
+ ]
+}
