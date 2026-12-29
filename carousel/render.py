@@ -69,7 +69,7 @@ def slide(i,s):
         qs=''.join(f'<div class="q"><div class="qq">Q{k+1}. {q}</div><div class="oo">{o}</div></div>' for k,(q,o) in enumerate(s['qs']))
         return f'<div class="s">{h}{title(s)}<div class="body">{qs}<div class="ans">{s["ans"]}</div></div>{FT}</div>'
     if t=='cta':
-        return f'<div class="s cta">{h}<div class="t">{s["title"]}</div><div class="links"><div>▶ youtube.com/@skyacademytelugu<small>Full classes – free</small></div><div>📲 skyacademytelugu.in/install<small>Daily mentorship, tests & PDFs</small></div><div>💬 wa.me/9491370061<small>Sales & support WhatsApp</small></div><div>📢 t.me/SKYACADEMYTELUGU<small>Free PDFs & daily updates</small></div></div>{FT}</div>'
+        return f'<div class="s cta">{h}<div class="t">{s["title"]}</div><div class="links"><div>▶ youtube.com/@skyacademytelugu<small>Full classes – free</small></div><div>📲 skyacademytelugu.in/install<small>Daily Compass, tests & PDFs</small></div><div>💬 wa.me/9491370061<small>Sales & support WhatsApp</small></div><div>📢 t.me/SKYACADEMYTELUGU<small>Free PDFs & daily updates</small></div></div>{FT}</div>'
 html='<html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Roboto+Slab:wght@800;900&family=Noto+Sans+Telugu:wght@500;600;700;800&display=swap" rel="stylesheet"><style>'+CSS+'</style></head><body>'+''.join(slide(i+1,s) for i,s in enumerate(d['slides']))+'</body></html>'
 open(f'{out}/c.html','w').write(html)
 js=f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1080,height:1350}}}});
