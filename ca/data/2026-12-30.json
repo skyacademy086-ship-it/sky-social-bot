@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-30",
+ "india": [
+  {
+   "tag": "Appointment",
+   "h": "Pavan Kapoor is the new Foreign Secretary",
+   "pts": [
+    "<b>30 Dec</b> న బాధ్యతలు; <b>Vikram Misri</b> స్థానంలో.",
+    "<b>1990</b> batch <b>IFS</b> officer; ముందు <b>Deputy NSA</b>.",
+    "<b>Russia</b> లో India Ambassador గా కూడా పని చేశారు."
+   ],
+   "gk": "<b>Foreign Secretary</b> = Ministry of External Affairs (<b>MEA</b>) administrative head.",
+   "ex": "Vikram Misri <b>35th</b>, Pavan Kapoor <b>36th</b> Foreign Secretary."
+  },
+  {
+   "tag": "Sports Law",
+   "h": "Parliament clears Anti-Doping Amendment Bill",
+   "pts": [
+    "<b>29 Dec</b> న Lok Sabha pass చేసింది; Rajya Sabha <b>23 Dec</b> న.",
+    "Banned substances <b>trafficking, supply</b> చేస్తే ఇప్పుడు <b>criminal penalties</b>.",
+    "Sports Minister <b>Mansukh Mandaviya</b> bill ప్రవేశపెట్టారు."
+   ],
+   "gk": "<b>WADA</b> = World Anti-Doping Agency; HQ <b>Montreal</b>. India లో <b>NADA</b>.",
+   "ex": "Revised <b>WADA Code</b> <b>1 January 2027</b> నుంచి అమలు."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Industry",
+   "h": "AP proposes 6 industrial parks under BHAVYA",
+   "pts": [
+    "సుమారు <b>3,485 acres</b> లో 6 parks; Parliament లో Centre వెల్లడి.",
+    "<b>Space City</b> (Tirupati), <b>Textile Park</b> (Palnadu), <b>Drone City</b> (Kurnool).",
+    "Aerospace and Defence Park: <b>Sri Sathya Sai</b> జిల్లా."
+   ],
+   "gk": "<b>BHAVYA</b> = Bharat Audyogik Vikas Yojana, investment-ready industrial parks scheme.",
+   "ex": "Organic Food Park: <b>Anakapalli</b>; Renewable Energy Zone: <b>Prakasam</b>."
+  },
+  {
+   "tag": "TTD",
+   "h": "8.55 lakh devotees had Vaikuntha Dwara darshan",
+   "pts": [
+    "<b>20 నుంచి 29 Dec</b> వరకు <b>10 రోజులు</b> Tirumala లో దర్శనం.",
+    "Hundi income <b>₹45 crore</b> (గత సారి ₹40 crore).",
+    "<b>39.55 lakh</b> భక్తులకు <b>Anna Prasadam</b>."
+   ],
+   "gk": "TTD <b>AP Charitable and Hindu Religious Institutions and Endowments Act, 1987</b> కింద పనిచేస్తుంది.",
+   "ex": "<b>Vaikuntha Ekadashi</b> ఈసారి <b>20 December</b>."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Drought Relief",
+   "h": "Rs 30,000 crore Praja Balam against El Nino",
+   "pts": [
+    "CM <b>Revanth Reddy</b> <b>30 Dec</b> న ప్రకటించారు.",
+    "<b>17 January 2027</b> నుంచి <b>6 నెలల</b> programme.",
+    "Drinking water, agriculture, rural employment, livestock కు priority."
+   ],
+   "gk": "<b>El Nino</b> = Pacific సముద్ర నీరు వేడెక్కడం; India లో <b>monsoon బలహీనపడే</b> అవకాశం.",
+   "ex": "Programme పేరు: <b>Praja Balam</b>."
+  },
+  {
+   "tag": "Assembly",
+   "h": "Telangana Assembly resolution against delimitation",
+   "pts": [
+    "<b>30 Dec</b> న Centre delimitation legislation ను వ్యతిరేకిస్తూ తీర్మానం.",
+    "Lok Sabha seats <b>50%</b> పెంపుతో <b>South</b> representation తగ్గుతుందని CM వాదన.",
+    "Voice vote తో ఆమోదం; BRS, BJP <b>నిరసన</b> తెలిపాయి."
+   ],
+   "gk": "<b>Article 82</b>: ప్రతి Census తర్వాత Lok Sabha seats readjustment.",
+   "ex": "Delimitation చేసేది <b>Delimitation Commission</b>."
+  }
+ ]
+}
