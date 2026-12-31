@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-31",
+ "india": [
+  {
+   "tag": "Delimitation",
+   "h": "Delimitation Commission formed",
+   "pts": [
+    "<b>30 Dec</b> gazette notification; <b>2 సంవత్సరాల</b> tenure.",
+    "Chairperson: Retired SC Judge <b>Satish Chandra Sharma</b>.",
+    "<b>Chief Election Commissioner</b> Gyanesh Kumar ex-officio member."
+   ],
+   "gk": "<b>Article 82</b> (Lok Sabha), <b>Article 170</b> (Assemblies): Census తర్వాత readjustment.",
+   "ex": "Chairperson = <b>Justice S. C. Sharma</b>."
+  },
+  {
+   "tag": "Banking",
+   "h": "RBI Financial Stability Report: bad loans at 1.6%",
+   "pts": [
+    "<b>30 Dec</b> న RBI report విడుదల.",
+    "<b>Gross NPA</b> September 2026 లో <b>1.6%</b> (March లో 1.8%).",
+    "<b>AI cyber attacks</b>, gold loans growth పై RBI హెచ్చరిక."
+   ],
+   "gk": "<b>FSR</b> = RBI <b>half-yearly</b> report (సంవత్సరానికి 2 సార్లు).",
+   "ex": "Gross NPA = <b>1.6%</b>, multi-decade low."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Welfare",
+   "h": "NTR Bharosa pensions paid a day early",
+   "pts": [
+    "New Year సందర్భంగా <b>31 Dec</b> నే పంపిణీ.",
+    "సుమారు <b>61.4 lakh</b> beneficiaries.",
+    "సుమారు <b>₹2,680 crore</b> విడుదల."
+   ],
+   "gk": "<b>NTR Bharosa</b> = AP ప్రభుత్వ social security pension scheme.",
+   "ex": "Scheme పేరు: <b>NTR Bharosa Pension</b>."
+  },
+  {
+   "tag": "Police",
+   "h": "AP crime down 11.2% in 2026",
+   "pts": [
+    "DGP <b>Harish Kumar Gupta</b> annual review లో వెల్లడి.",
+    "Crimes against <b>SC/ST</b> <b>23.7%</b> తగ్గాయి.",
+    "<b>Cyber crimes</b> మాత్రం <b>20%</b> పెరిగాయి."
+   ],
+   "gk": "<b>Police</b>, <b>Public Order</b> = <b>State List</b> (7th Schedule).",
+   "ex": "AP crime rate <b>11.2%</b> తగ్గింది."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "High Court",
+   "h": "Tapabrata Chakraborty is new Telangana HC Chief Justice",
+   "pts": [
+    "<b>31 Dec</b> న Union Law Ministry notification.",
+    "ప్రస్తుతం <b>Calcutta High Court</b> Acting Chief Justice.",
+    "<b>Aparesh Kumar Singh</b> Supreme Court కు వెళ్లడంతో ఈ ఖాళీ."
+   ],
+   "gk": "<b>Article 217</b>: High Court Judges ను <b>President</b> నియమిస్తారు.",
+   "ex": "Telangana HC new CJ: <b>Justice Tapabrata Chakraborty</b>."
+  },
+  {
+   "tag": "Appointments",
+   "h": "17 Telangana IPS officers promoted",
+   "pts": [
+    "<b>2009</b> batch లో 5 గురు <b>IGP</b> rank కు.",
+    "<b>2013</b> batch లో 12 మంది <b>DIG</b> rank కు.",
+    "<b>1 January 2027</b> నుంచి అమలు."
+   ],
+   "gk": "<b>IPS</b> = All India Service (<b>Article 312</b>).",
+   "ex": "Ranks: DIG తర్వాత <b>IGP</b>."
+  }
+ ]
+}
