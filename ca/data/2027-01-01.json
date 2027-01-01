@@ -1,0 +1,75 @@
+{
+ "date": "2027-01-01",
+ "india": [
+  {
+   "tag": "Appointments",
+   "h": "Sunil Kumar Singh is new CBDT Chairman",
+   "pts": [
+    "<b>1 January 2027</b> నుంచి బాధ్యతలు.",
+    "<b>1991</b> batch IRS (Income Tax) officer.",
+    "<b>Ravi Agrawal</b> స్థానంలో నియామకం."
+   ],
+   "gk": "<b>CBDT</b> = <b>Finance Ministry</b>, Department of Revenue కింద statutory body.",
+   "ex": "CBDT new Chairman = <b>Sunil Kumar Singh</b>."
+  },
+  {
+   "tag": "Banking",
+   "h": "RBI's new loan recovery rules start",
+   "pts": [
+    "<b>1 January 2027</b> నుంచి అమలు.",
+    "Recovery calls, visits: సాధారణంగా <b>8 AM - 7 PM</b> మధ్యే.",
+    "<b>బెదిరింపులు</b>, abusive language పై నిషేధం."
+   ],
+   "gk": "<b>RBI</b> స్థాపన: <b>1 April 1935</b>, RBI Act 1934.",
+   "ex": "Recovery time window = <b>8 AM to 7 PM</b>."
+  }
+ ],
+ "ap": [
+  {
+   "tag": "Recruitment",
+   "h": "Notification for 32 APP posts",
+   "pts": [
+    "<b>SLPRB</b> AP ద్వారా <b>Assistant Public Prosecutor</b> ఖాళీలు.",
+    "<b>Online</b> ద్వారా మాత్రమే apply చేయాలి.",
+    "Application, exam <b>dates</b> తర్వాత ప్రకటిస్తారు."
+   ],
+   "gk": "<b>SLPRB</b> = State Level Police Recruitment Board.",
+   "ex": "AP APP vacancies = <b>32</b>."
+  },
+  {
+   "tag": "Agriculture",
+   "h": "Udyana Sanjeevani to save orchards",
+   "pts": [
+    "కరువు ప్రాంతాల్లో పండ్ల తోటలకు <b>tanker water</b>.",
+    "ఖర్చులో <b>80%</b> ప్రభుత్వం భరిస్తుంది.",
+    "<b>e-Crop</b> registered రైతులకు, <b>5 acres</b> వరకు."
+   ],
+   "gk": "<b>Agriculture</b> = <b>State List</b> (7th Schedule).",
+   "ex": "Government share = <b>80%</b>."
+  }
+ ],
+ "tg": [
+  {
+   "tag": "Drought Plan",
+   "h": "Praja Balam: Rs 30,000 crore action plan",
+   "pts": [
+    "<b>2027</b> లో మొదటి file గా CM <b>Revanth Reddy</b> సంతకం.",
+    "<b>El Nino</b> ప్రభావాన్ని ఎదుర్కోవడమే లక్ష్యం.",
+    "<b>31</b> districts లోని <b>365</b> drought mandals కు ప్రాధాన్యం."
+   ],
+   "gk": "<b>El Nino</b> = Pacific Ocean వేడెక్కడం; India monsoon బలహీనపడవచ్చు.",
+   "ex": "Programme పేరు: <b>Praja Balam</b>."
+  },
+  {
+   "tag": "Health",
+   "h": "197 deceased organ donors in 2026",
+   "pts": [
+    "<b>Jeevandan</b> programme కింద నమోదు.",
+    "మొత్తం <b>723</b> organs, tissues సేకరణ.",
+    "2025 లో <b>205</b> donors."
+   ],
+   "gk": "<b>Transplantation of Human Organs and Tissues Act, 1994</b>.",
+   "ex": "Telangana organ donation programme = <b>Jeevandan</b>."
+  }
+ ]
+}
